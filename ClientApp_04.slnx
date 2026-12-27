@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClientApp_04/ClientApp_04.csproj" Id="3d7ac3f1-83a2-4984-9992-8062f385e702" />
+  <Project Path="ServerApp_04/ServerApp_04.csproj" />
+</Solution>
